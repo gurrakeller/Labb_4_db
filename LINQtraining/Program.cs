@@ -328,7 +328,6 @@ namespace LINQtraining
             //made it async so we can use await to check if there already exists a grade, and in that case edit that one instead of creating a new one risking douplicate grades.
             //also so i can seperate the info gathering from console and the actual transaction logic. And yes i realise i shoudev done this in the entire thing
             //but realistically only you will be seeing this anyways Aldor so i guess its fine x(.
-            //Its now 03:00 and im tired ok leave me alone. Atleast with this i hope im finally caught up again.
             using var transaction = context.Database.BeginTransaction();
 
             try
